@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.10.0.schema.json
 PackageIdentifier: ThePictureOrg.Datewell
-PackageVersion: 1.6.39
+PackageVersion: 1.18.3
 InstallerType: nullsoft
 Scope: user
 InstallModes:
@@ -16,7 +16,7 @@ AppsAndFeaturesEntries:
 - DisplayName: Datewell™
   Publisher: The Picture Org LLC
   ProductCode: PictureOrgDatewell
-ReleaseDate: 2026-11-07
+ReleaseDate: 2026-12-17
 ExpectedReturnCodes:
 - InstallerReturnCode: 5
   ReturnResponse: packageInUse
@@ -24,7 +24,7 @@ ExpectedReturnCodes:
   ReturnResponse: packageInUse
 Installers:
 - Architecture: x64
-  InstallerUrl: "https://pictureorg-keys.thepictureorg.workers.dev/release/datewell/ThePictureOrg-Datewell-Setup-1.6.39.exe"
-  InstallerSha256: B79A9CB8B9CA709100F6ED09D618F1253C29340E176376B1216CBF464A716885
+  InstallerUrl: "https://pictureorg-keys.thepictureorg.workers.dev/release/datewell/ThePictureOrg-Datewell-Setup-1.18.3.exe"
+  InstallerSha256: FF6176A1FB26CF671C3697B0631733301223DC896C878C49690A209C3F0DBEC2
 ManifestType: installer
 ManifestVersion: 1.10.0
