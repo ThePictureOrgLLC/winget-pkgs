@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.10.0.schema.json
 PackageIdentifier: ThePictureOrg.Squarewell
-PackageVersion: 1.6.74
+PackageVersion: 1.6.110
 InstallerType: nullsoft
 Scope: user
 InstallModes:
@@ -16,7 +16,7 @@ AppsAndFeaturesEntries:
 - DisplayName: "Squarewell™ Auto Crop & Straighten"
   Publisher: The Picture Org LLC
   ProductCode: PictureOrgAutoCrop
-ReleaseDate: 2026-11-07
+ReleaseDate: 2026-12-17
 ExpectedReturnCodes:
 - InstallerReturnCode: 5
   ReturnResponse: packageInUse
@@ -24,7 +24,7 @@ ExpectedReturnCodes:
   ReturnResponse: packageInUse
 Installers:
 - Architecture: x64
-  InstallerUrl: "https://pictureorg-keys.thepictureorg.workers.dev/release/autocrop/ThePictureOrg-Squarewell-Setup-1.6.74.exe"
-  InstallerSha256: 2E90B28CF8246C198A3958747C379083A7FE4F65867ACE11C684327C05CC63B2
+  InstallerUrl: "https://pictureorg-keys.thepictureorg.workers.dev/release/autocrop/ThePictureOrg-Squarewell-Setup-1.6.110.exe"
+  InstallerSha256: D2BF664D81607D6780A8370FDADB55E6ECE43705D1E00C8AA36A449367EBF25D
 ManifestType: installer
 ManifestVersion: 1.10.0
