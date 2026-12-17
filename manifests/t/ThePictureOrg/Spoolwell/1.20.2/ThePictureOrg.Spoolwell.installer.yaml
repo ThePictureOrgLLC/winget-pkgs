@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.10.0.schema.json
 PackageIdentifier: ThePictureOrg.Spoolwell
-PackageVersion: 1.16.8
+PackageVersion: 1.20.2
 InstallerType: nullsoft
 Scope: user
 InstallModes:
@@ -16,10 +16,10 @@ AppsAndFeaturesEntries:
 - DisplayName: Spoolwell™ Video Finishing Toolbox
   Publisher: The Picture Org LLC
   ProductCode: PictureOrgMediaToolbox
-ReleaseDate: 2026-11-07
+ReleaseDate: 2026-12-17
 Installers:
 - Architecture: x64
-  InstallerUrl: "https://pictureorg-keys.thepictureorg.workers.dev/release/toolbox/ThePictureOrg-Spoolwell-Setup-1.16.8.exe"
-  InstallerSha256: DC8996C142E7E6D46A66723C49F085C0452C839F36B6FB6F11ECCE96A3085123
+  InstallerUrl: "https://pictureorg-keys.thepictureorg.workers.dev/release/toolbox/ThePictureOrg-Spoolwell-Setup-1.20.2.exe"
+  InstallerSha256: AAA3659C17F0E5A4F10BDBDCDE78E7B1B8019E9C7D126D023E7185B462ABE4FF
 ManifestType: installer
 ManifestVersion: 1.10.0
